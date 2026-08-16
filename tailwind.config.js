@@ -10,7 +10,7 @@ module.exports = {
                 primary: "#1A1A1A",
                 "on-primary": "#FDFBF7",
                 "surface-variant": "#E6D5C3",
-                "on-surface-variant": "#8B7D72",
+                "on-surface-variant": "#5a4c41ff",
                 "surface-container": "#F4ECE4",
                 "surface-container-low": "#FAEDDF",
                 "outline-variant": "#A39E9A",
@@ -31,11 +31,11 @@ module.exports = {
             },
             fontFamily: {
                 "body-lg": ["Manrope"],
-                "headline-xl": ["Bodoni Moda"],
+                "headline-xl": ["Playfair Display"],
                 "label-sm": ["Manrope"],
-                "headline-lg-mobile": ["Bodoni Moda"],
+                "headline-lg-mobile": ["Playfair Display"],
                 "body-md": ["Manrope"],
-                "headline-lg": ["Bodoni Moda"],
+                "headline-lg": ["Playfair Display"],
             },
             fontSize: {
                 "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
